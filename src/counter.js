@@ -1,4 +1,6 @@
 import { google } from "googleapis";
+import dotenv from "dotenv";
+dotenv.config();
 
 const SCOPES = ["https://www.googleapis.com/auth/spreadsheets.readonly"];
 const KEYFILE = "key.json";   // Keep in .gitignore
